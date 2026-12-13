@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arturocobama-dot.github.io/Toros-Barcial/sitemap.xml
